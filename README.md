@@ -1,0 +1,2 @@
+# bogobot
+Ne znayu
